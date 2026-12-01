@@ -1,0 +1,87 @@
+-- Query Execution Logs After Optimization
+
+This file contains the execution logs collected after optimizing the original SQL query.
+
+It documents the query's performance after applying optimization techniques, 
+including execution time and resource usage, to evaluate the improvements compared to the baseline results.
+
+
+
+FIRST_RUN:
+
+Planning:
+   Buffers: shared hit=252
+ Planning Time: 14.630 ms
+ JIT:
+   Functions: 98
+   Options: Inlining true, Optimization true, Expressions true, Deforming true
+   Timing: Generation 40.829 ms, Inlining 3051.650 ms, Optimization 1404.695 ms, Emission 1072.371 ms, Total 5569.545 ms
+ Execution Time: 51941.523 ms
+(92 rows)
+
+(END)
+
+
+
+SECOND_RUN:
+
+Planning:
+   Buffers: shared hit=2
+ Planning Time: 10.412 ms
+ JIT:
+   Functions: 98
+   Options: Inlining true, Optimization true, Expressions true, Deforming true
+   Timing: Generation 13.194 ms, Inlining 724.482 ms, Optimization 587.721 ms, Emission 470.291 ms, Total 1795.688 ms
+ Execution Time: 19310.255 ms
+(92 rows)
+
+(END)
+
+
+
+THIRD_RUN:
+
+Planning:
+   Buffers: shared hit=2
+ Planning Time: 0.889 ms
+ JIT:
+   Functions: 98
+   Options: Inlining true, Optimization true, Expressions true, Deforming true
+   Timing: Generation 9.629 ms, Inlining 785.898 ms, Optimization 842.268 ms, Emission 340.777 ms, Total 1978.571 ms
+ Execution Time: 11188.455 ms
+(92 rows)
+
+(END)
+
+
+
+
+
+
+----TWO MORE TO CONFIRM THE IMPROVE
+(1)
+Planning:
+   Buffers: shared hit=2
+ Planning Time: 0.908 ms
+ JIT:
+   Functions: 98
+   Options: Inlining true, Optimization true, Expressions true, Deforming true
+   Timing: Generation 7.665 ms, Inlining 716.628 ms, Optimization 1054.173 ms, Emission 399.512 ms, Total 2177.977 ms
+ Execution Time: 8290.154 ms
+(92 rows)
+
+(END)
+
+
+(2)
+Planning:
+   Buffers: shared hit=2
+ Planning Time: 1.170 ms
+ JIT:
+   Functions: 98
+   Options: Inlining true, Optimization true, Expressions true, Deforming true
+   Timing: Generation 7.579 ms, Inlining 492.019 ms, Optimization 599.852 ms, Emission 284.250 ms, Total 1383.699 ms
+ Execution Time: 7411.058 ms
+(92 rows)
+
+(END)

@@ -1,0 +1,46 @@
+
+FIRST_RUN:
+
+
+Planning:
+   Buffers: shared hit=256
+ Planning Time: 21.640 ms
+ JIT:
+   Functions: 226
+   Options: Inlining true, Optimization true, Expressions true, Deforming true
+   Timing: Generation 85.426 ms, Inlining 3068.098 ms, Optimization 1334.373 ms, Emission 887.171 ms, Total 5375.069 ms
+ Execution Time: 477256.215 ms
+(142 rows)
+
+(END)
+
+
+
+SECOND_RUN:
+
+Planning:
+   Buffers: shared hit=16
+ Planning Time: 20.770 ms
+ JIT:
+   Functions: 226
+   Options: Inlining true, Optimization true, Expressions true, Deforming true
+   Timing: Generation 50.489 ms, Inlining 9555.354 ms, Optimization 1257.775 ms, Emission 942.605 ms, Total 11806.222 ms
+ Execution Time: 375310.487 ms
+(142 rows)
+
+(END)
+
+
+THIRD_RUN:
+
+ Planning:
+   Buffers: shared hit=16
+ Planning Time: 13.925 ms
+ JIT:
+   Functions: 226
+   Options: Inlining true, Optimization true, Expressions true, Deforming true
+   Timing: Generation 54.014 ms, Inlining 3416.707 ms, Optimization 1828.255 ms, Emission 1387.709 ms, Total 6686.684 ms
+ Execution Time: 370535.702 ms
+(142 rows)
+
+(END)
